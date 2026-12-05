@@ -9,6 +9,8 @@
 <meta name="description" content="Dental 24 in Näfels (GL): Zahnarztpraxis mit Krone in 60 Minuten, Implantaten, Wurzelbehandlung, Prophylaxe und digitalem 2D-Röntgen. Jetzt Termin vereinbaren.">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="only light">
+<meta name="darkreader-lock">
 <!-- TODO: nach dem Deployment die echte Domain eintragen (https://...) -->
 <link rel="canonical" href="https://www.example.ch/">
 <link rel="alternate" hreflang="de" href="https://www.example.ch/">
@@ -38,10 +40,8 @@
 <style>@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/02e891cb71.woff) format("woff")}@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/f2cb27b496.woff) format("woff")}@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/05c3c656a8.woff) format("woff")}@font-face{font-family:"Onest";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/6754043189.woff2) format("woff2")}@font-face{font-family:"Onest";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/b50295c22c.woff2) format("woff2")}@font-face{font-family:"Onest";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/cb23cb9c5a.woff2) format("woff2")}@font-face{font-family:"Onest";font-style:normal;font-weight:800;font-display:swap;src:url(fonts/3523b9e0a4.woff2) format("woff2")}@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/e5e6761eae.woff2) format("woff2")}@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/79e62f3332.woff2) format("woff2")}@font-face{font-family:"Nunito";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/3a62cb750e.woff2) format("woff2")}@font-face{font-family:"Nunito";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/b770df7528.woff2) format("woff2")}</style>
 <script>document.documentElement.className+=" js"</script>
 <style>
-:root{--white:#fff;--paper:#f5f6f9;--fog:#e7eaf1;--ink:#131a24;--blue:#1d4fe8;--blue2:#143bb8;--mut:#5b6575;--bg:var(--white);--bg2:var(--paper);--bd:var(--fog);--tx:var(--ink);--card:var(--white);
+:root{color-scheme:only light;--white:#fff;--paper:#f5f6f9;--fog:#e7eaf1;--ink:#131a24;--blue:#1d4fe8;--blue2:#143bb8;--mut:#5b6575;--bg:var(--white);--bg2:var(--paper);--bd:var(--fog);--tx:var(--ink);--card:var(--white);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d121a;--bg2:#131a24;--bd:#243044;--tx:#eef1f6;--mut:#9aa6b8;--card:#161e2b;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0d121a;--bg2:#131a24;--bd:#243044;--tx:#eef1f6;--mut:#9aa6b8;--card:#161e2b;color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;padding-bottom:72px}
@@ -82,8 +82,6 @@ h2{font-size:clamp(26px,3.6vw,40px);margin:10px 0 14px;letter-spacing:-.01em;lin
 p.t{color:var(--mut);max-width:460px}
 .two{display:grid;grid-template-columns:1fr 1.25fr;gap:44px;align-items:center}
 .ph{min-height:340px;height:100%;border-radius:24px;background:linear-gradient(135deg,var(--fog),var(--bg2));display:grid;place-items:center;color:var(--mut);text-align:center;padding:14px;font-size:14px;border:1px solid var(--bd)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ph,:root:not([data-theme="light"]) .map{background:var(--bd)}}
-:root[data-theme="dark"] .ph,:root[data-theme="dark"] .map{background:var(--bd)}
 /* stats */
 .stats{border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);padding:44px 0}
 .sg{display:grid;grid-template-columns:1.2fr repeat(4,1fr);gap:24px;align-items:start}
@@ -137,8 +135,6 @@ section{padding:54px 0}.sh{flex-direction:column;align-items:start}
 h1{font-size:clamp(28px,3.6vw,52px);line-height:1.08;hyphens:auto;overflow-wrap:break-word}
 .hero{min-height:min(calc(100svh - 68px),760px)}
 .logo img{display:block;height:46px;width:auto}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo img{filter:brightness(1.5)}}
-:root[data-theme="dark"] .logo img{filter:brightness(1.5)}
 .btn.ghost{background:transparent;color:var(--tx);border:1.5px solid color-mix(in srgb,var(--tx) 35%,transparent)}
 .btn.ghost:hover{background:color-mix(in srgb,var(--tx) 6%,transparent)}
 .btn svg{flex:none}.cta{gap:14px}
@@ -166,8 +162,6 @@ section.about{align-items:flex-start;min-height:560px;background-position:52% bo
 .about .in{padding:44px var(--px)}}
 @media(max-width:600px){.nav .btn{display:none}.mob{display:flex}.logo img{height:38px}.cta .btn{flex:1 1 100%;justify-content:center}.panel{min-height:150px}}
 .logo .ld{display:none}.logo img{filter:none!important}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo .ll{display:none}:root:not([data-theme="light"]) .logo .ld{display:block}:root:not([data-theme="light"]) .chip.em{color:#7ea1ff}}
-:root[data-theme="dark"] .logo .ll{display:none}:root[data-theme="dark"] .logo .ld{display:block}
 .chip.em{opacity:1;color:var(--blue);font-weight:600}
 .svc{display:flex;flex-direction:column;gap:10px;height:auto}
 .srow{display:flex;gap:10px;height:clamp(210px,17vw,270px)}
